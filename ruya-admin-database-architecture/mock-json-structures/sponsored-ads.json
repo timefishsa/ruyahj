@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "code": "40001",
+    "title_ar": "ارتقِ بعلامتك التجارية",
+    "subtitle_ar": "إعلاناتك تصل لأكبر شريحة",
+    "media_type": "image",
+    "media": {
+      "url": "https://cdn.ruya.ye/sponsored/40001/full.jpg",
+      "variants": {
+        "thumb": "https://cdn.ruya.ye/sponsored/40001/thumb.jpg",
+        "card":  "https://cdn.ruya.ye/sponsored/40001/card.jpg",
+        "full":  "https://cdn.ruya.ye/sponsored/40001/full.jpg"
+      }
+    },
+    "link_type": "internal",
+    "link_target": "/billboards",
+    "cta_label_ar": "اعرف المزيد",
+    "starts_at": "2026-05-01T00:00:00Z",
+    "ends_at": "2026-12-31T23:59:59Z",
+    "position": 1,
+    "active": true,
+    "views_count": 12450,
+    "clicks_count": 980
+  },
+  {
+    "id": 2,
+    "code": "40002",
+    "title_ar": "شاهد قوة LED",
+    "subtitle_ar": "اعرض فيديو إعلانك بدقة 4K",
+    "media_type": "video",
+    "media": {
+      "url": "https://cdn.ruya.ye/sponsored/40002/promo.mp4",
+      "duration_seconds": 12
+    },
+    "link_type": "whatsapp",
+    "link_target": "967774786786",
+    "cta_label_ar": "احجز الآن",
+    "starts_at": "2026-05-15T00:00:00Z",
+    "ends_at": "2026-09-15T23:59:59Z",
+    "position": 2,
+    "active": true,
+    "views_count": 6320,
+    "clicks_count": 540
+  },
+  {
+    "id": 3,
+    "code": "40003",
+    "title_ar": "خصم رمضان 20%",
+    "subtitle_ar": "على جميع باقات الإعلانات الرقمية",
+    "media_type": "image",
+    "media": {
+      "url": "https://cdn.ruya.ye/sponsored/40003/full.jpg"
+    },
+    "link_type": "external",
+    "link_target": "https://ruya.ye/ramadan",
+    "cta_label_ar": "اكتشف العروض",
+    "starts_at": "2026-03-01T00:00:00Z",
+    "ends_at": "2026-04-15T23:59:59Z",
+    "position": 3,
+    "active": false,
+    "views_count": 8900,
+    "clicks_count": 1240
+  }
+]

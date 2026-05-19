@@ -1,0 +1,8 @@
+[
+  { "id": 1, "platform": "whatsapp",  "url": "https://wa.me/967774786786", "label_ar": "واتساب",  "icon": "whatsapp",  "ordering": 1, "visible": true },
+  { "id": 2, "platform": "facebook",  "url": "https://facebook.com/ruya.ye", "label_ar": "فيسبوك", "icon": "facebook",  "ordering": 2, "visible": true },
+  { "id": 3, "platform": "instagram", "url": "https://instagram.com/ruya.ye", "label_ar": "انستقرام", "icon": "instagram","ordering": 3, "visible": true },
+  { "id": 4, "platform": "tiktok",    "url": "https://tiktok.com/@ruya.ye", "label_ar": "تيك توك", "icon": "tiktok",    "ordering": 4, "visible": true },
+  { "id": 5, "platform": "snapchat",  "url": "https://snapchat.com/add/ruya.ye", "label_ar": "سناب شات", "icon": "snapchat", "ordering": 5, "visible": true },
+  { "id": 6, "platform": "youtube",   "url": "https://youtube.com/@ruya-ye", "label_ar": "يوتيوب", "icon": "youtube",   "ordering": 6, "visible": false }
+]

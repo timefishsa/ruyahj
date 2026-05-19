@@ -1,0 +1,60 @@
+{
+  "guard": "admin",
+  "permissions": [
+    "dashboard.view",
+    "billboards.view", "billboards.create", "billboards.update", "billboards.delete", "billboards.feature",
+    "services.view", "services.create", "services.update", "services.delete", "services.feature",
+    "sponsored.view", "sponsored.create", "sponsored.update", "sponsored.delete",
+    "locations.view", "locations.manage",
+    "bookings.view", "bookings.update", "bookings.confirm", "bookings.cancel", "bookings.delete",
+    "reviews.view", "reviews.moderate", "reviews.delete",
+    "users.view", "users.manage",
+    "admins.view", "admins.manage",
+    "roles.manage",
+    "settings.view", "settings.update", "settings.sensitive",
+    "audit.view",
+    "media.upload", "media.delete",
+    "exports.run"
+  ],
+  "roles": {
+    "super-admin": "*",
+    "manager": [
+      "dashboard.view",
+      "billboards.view", "billboards.create", "billboards.update", "billboards.delete", "billboards.feature",
+      "services.view", "services.create", "services.update", "services.delete", "services.feature",
+      "sponsored.view", "sponsored.create", "sponsored.update", "sponsored.delete",
+      "locations.view", "locations.manage",
+      "bookings.view", "bookings.update", "bookings.confirm", "bookings.cancel",
+      "reviews.view", "reviews.moderate", "reviews.delete",
+      "users.view", "users.manage",
+      "settings.view", "settings.update",
+      "audit.view",
+      "media.upload", "media.delete",
+      "exports.run"
+    ],
+    "sales-agent": [
+      "dashboard.view",
+      "billboards.view", "services.view", "sponsored.view",
+      "bookings.view", "bookings.update", "bookings.confirm", "bookings.cancel",
+      "reviews.view",
+      "users.view", "users.manage",
+      "exports.run"
+    ],
+    "content-editor": [
+      "dashboard.view",
+      "billboards.view", "billboards.create", "billboards.update", "billboards.feature",
+      "services.view", "services.create", "services.update", "services.feature",
+      "sponsored.view", "sponsored.create", "sponsored.update",
+      "locations.view", "locations.manage",
+      "reviews.view", "reviews.moderate",
+      "media.upload", "media.delete",
+      "settings.view"
+    ],
+    "viewer": [
+      "dashboard.view",
+      "billboards.view", "services.view", "sponsored.view", "locations.view",
+      "bookings.view", "reviews.view", "users.view",
+      "settings.view"
+    ]
+  }
+}

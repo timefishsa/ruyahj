@@ -1,0 +1,4 @@
+[
+  { "id": 1, "platform": "ios",     "min_version": "1.0.0", "latest_version": "1.2.1", "force_update": false, "whats_new_ar": "تحسينات في الأداء وإصلاحات.", "released_at": "2026-05-10T10:00:00Z" },
+  { "id": 2, "platform": "android", "min_version": "1.0.0", "latest_version": "1.2.3", "force_update": false, "whats_new_ar": "إضافة إشعارات الحجز.",       "released_at": "2026-05-12T10:00:00Z" }
+]

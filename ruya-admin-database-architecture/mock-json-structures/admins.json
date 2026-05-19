@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Super Admin",
+    "email": "admin@ruya.ye",
+    "phone": "+967774786786",
+    "status": "active",
+    "roles": ["super-admin"],
+    "two_factor_enabled": true,
+    "last_login_at": "2026-05-15T08:30:00Z",
+    "last_login_ip": "41.218.55.10"
+  },
+  {
+    "id": 2,
+    "name": "Manager - Sana'a",
+    "email": "manager.sanaa@ruya.ye",
+    "phone": "+967777001122",
+    "status": "active",
+    "roles": ["manager"],
+    "two_factor_enabled": true,
+    "last_login_at": "2026-05-15T07:50:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Sales Agent",
+    "email": "sales1@ruya.ye",
+    "status": "active",
+    "roles": ["sales-agent"],
+    "two_factor_enabled": false
+  },
+  {
+    "id": 4,
+    "name": "Content Editor",
+    "email": "content@ruya.ye",
+    "status": "active",
+    "roles": ["content-editor"]
+  }
+]

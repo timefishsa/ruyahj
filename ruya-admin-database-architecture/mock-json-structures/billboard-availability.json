@@ -1,0 +1,13 @@
+{
+  "billboard_id": 12,
+  "billboard_code": "10234",
+  "type": "standard",
+  "rows": [
+    { "id": 1001, "billboard_id": 12, "date": "2026-06-01", "booking_id": 501, "status": "booked" },
+    { "id": 1002, "billboard_id": 12, "date": "2026-06-02", "booking_id": 501, "status": "booked" },
+    { "id": 1003, "billboard_id": 12, "date": "2026-06-03", "booking_id": 501, "status": "booked" },
+    { "id": 1004, "billboard_id": 12, "date": "2026-06-04", "booking_id": 501, "status": "booked" },
+    { "id": 1005, "billboard_id": 12, "date": "2026-06-15", "booking_id": null, "status": "maintenance" },
+    { "id": 1006, "billboard_id": 12, "date": "2026-06-16", "booking_id": null, "status": "maintenance" }
+  ]
+}

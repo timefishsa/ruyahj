@@ -1,0 +1,10 @@
+{
+  "message": "اللوحة غير متاحة في بعض التواريخ المطلوبة",
+  "code": "BOOKING_CONFLICT",
+  "billboard_code": "10240",
+  "type": "led_video",
+  "conflicts": [
+    { "date": "2026-06-03", "minutes_requested": 10, "minutes_remaining": 0,   "reason": "capacity_full" },
+    { "date": "2026-06-07", "minutes_requested": 10, "minutes_remaining": 5,   "reason": "capacity_insufficient" }
+  ]
+}

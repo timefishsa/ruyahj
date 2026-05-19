@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name_ar": "صنعاء", "name_en": "Sana'a", "slug": "sanaa", "country_code": "YE", "latitude": 15.3694, "longitude": 44.1910, "ordering": 1, "active": true, "created_at": "2026-01-01T08:00:00Z", "updated_at": "2026-01-01T08:00:00Z" },
+  { "id": 2, "name_ar": "عدن", "name_en": "Aden", "slug": "aden", "country_code": "YE", "latitude": 12.7855, "longitude": 45.0187, "ordering": 2, "active": true, "created_at": "2026-01-01T08:00:00Z", "updated_at": "2026-01-01T08:00:00Z" },
+  { "id": 3, "name_ar": "تعز", "name_en": "Taiz", "slug": "taiz", "country_code": "YE", "latitude": 13.5795, "longitude": 44.0209, "ordering": 3, "active": true, "created_at": "2026-01-01T08:00:00Z", "updated_at": "2026-01-01T08:00:00Z" },
+  { "id": 4, "name_ar": "الحديدة", "name_en": "Hodeidah", "slug": "hodeidah", "country_code": "YE", "latitude": 14.7978, "longitude": 42.9545, "ordering": 4, "active": true, "created_at": "2026-01-01T08:00:00Z", "updated_at": "2026-01-01T08:00:00Z" },
+  { "id": 5, "name_ar": "إب", "name_en": "Ibb", "slug": "ibb", "country_code": "YE", "latitude": 13.9667, "longitude": 44.1833, "ordering": 5, "active": true, "created_at": "2026-01-01T08:00:00Z", "updated_at": "2026-01-01T08:00:00Z" }
+]

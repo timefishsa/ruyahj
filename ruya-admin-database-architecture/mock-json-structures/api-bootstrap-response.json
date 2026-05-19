@@ -1,0 +1,24 @@
+{
+  "data": {
+    "app": {
+      "name_ar": "رؤية للتسويق والإعلانات",
+      "default_language": "ar",
+      "support_phone": "+967774786786"
+    },
+    "cities": [
+      { "id": 1, "name": "صنعاء", "slug": "sanaa" },
+      { "id": 2, "name": "عدن",   "slug": "aden" },
+      { "id": 3, "name": "تعز",   "slug": "taiz" },
+      { "id": 4, "name": "الحديدة","slug": "hodeidah" },
+      { "id": 5, "name": "إب",    "slug": "ibb" }
+    ],
+    "social_links": [
+      { "platform": "whatsapp",  "url": "https://wa.me/967774786786" },
+      { "platform": "facebook",  "url": "https://facebook.com/ruya.ye" },
+      { "platform": "instagram", "url": "https://instagram.com/ruya.ye" }
+    ],
+    "slider": { "autoplay_ms": 4500, "loop": true, "show_dots": true, "max_items": 8 },
+    "whatsapp": { "booking_number": "967774786786" },
+    "app_version": { "platform": "ios", "latest_version": "1.2.1", "force_update": false }
+  }
+}

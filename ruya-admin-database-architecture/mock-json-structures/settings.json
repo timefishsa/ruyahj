@@ -1,0 +1,55 @@
+{
+  "general": {
+    "app_name_ar": "رؤية للتسويق والإعلانات",
+    "app_name_en": "Ruya Marketing & Advertising",
+    "default_city_id": 1,
+    "default_language": "ar",
+    "support_email": "support@ruya.ye",
+    "primary_phone": "+967774786786",
+    "maintenance_mode": false
+  },
+  "whatsapp": {
+    "booking_number": "967774786786",
+    "message_template_standard": "السلام عليكم\nرقم الحجز: {booking_code}\nنوع الحجز: {type_label}\nاللوحة: {billboard_title} (كود {billboard_code})\nالمدينة: {city_name}\nمن {start_date} إلى {end_date} ({total_days} يوم)\nالإجمالي: {total_price} ريال\nالاسم: {customer_name}\nالجوال: {customer_phone}",
+    "message_template_led": "السلام عليكم\nرقم الحجز: {booking_code}\nLED - {billboard_title} (كود {billboard_code})\nمن {start_date} إلى {end_date}\nمدة الإعلان: {spot_duration_seconds} ثانية\nعدد التشغيلات اليومية: {daily_play_count}\nالإجمالي: {total_price} ريال\nالاسم: {customer_name}\nالجوال: {customer_phone}",
+    "message_template_service": "السلام عليكم\nرقم الحجز: {booking_code}\nالخدمة: {service_title} (كود {service_code})\nالباقة: {package}\nالإجمالي: {total_price} ريال\nالاسم: {customer_name}\nالجوال: {customer_phone}"
+  },
+  "booking": {
+    "min_days_standard": 1,
+    "max_days_standard": 365,
+    "advance_notice_hours": 2,
+    "allow_overlapping": false,
+    "pending_hold_hours": 24,
+    "weekend_multiplier": 1.10,
+    "ramadan_multiplier": 1.20,
+    "season_multipliers": { "eid_week": 1.30 },
+    "led": {
+      "spot_durations": [10, 15, 30],
+      "daily_window": { "start": "06:00", "end": "23:59" },
+      "default_daily_minutes": 720,
+      "pricing_per_play": { "10": 50, "15": 75, "30": 140 }
+    }
+  },
+  "slider": {
+    "autoplay_ms": 4500,
+    "loop": true,
+    "show_dots": true,
+    "pause_on_interaction": true,
+    "max_items": 8
+  },
+  "media": {
+    "disk": "s3",
+    "max_upload_mb": 50,
+    "allowed_mimes": ["image/jpeg","image/png","image/webp","video/mp4"],
+    "image_variants": {
+      "thumb": { "width": 400 },
+      "card":  { "width": 800 },
+      "full":  { "width": 1600 }
+    }
+  },
+  "featured": {
+    "auto_feature_five_star": true,
+    "min_reviews_for_auto": 10,
+    "min_rating_for_auto": 4.80
+  }
+}

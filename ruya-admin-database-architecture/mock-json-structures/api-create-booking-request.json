@@ -1,0 +1,31 @@
+{
+  "examples": {
+    "standard": {
+      "billboard_code": "10234",
+      "type": "standard",
+      "start_date": "2026-06-01",
+      "end_date": "2026-06-10",
+      "customer_name": "محمد علي",
+      "customer_phone": "+967777123456",
+      "notes": "تركيب التصميم يوم 1 يونيو"
+    },
+    "led_video": {
+      "billboard_code": "10240",
+      "type": "led_video",
+      "start_date": "2026-06-05",
+      "end_date": "2026-06-19",
+      "spot_duration_seconds": 15,
+      "daily_play_count": 40,
+      "customer_name": "أحمد سالم",
+      "customer_phone": "+967733998877"
+    },
+    "service": {
+      "service_code": "30010",
+      "type": "service",
+      "package": "Basic",
+      "customer_name": "ندى عبدالله",
+      "customer_phone": "+967711445566",
+      "notes": "حملة لمتجر ملابس - فئة عمرية 18-30"
+    }
+  }
+}

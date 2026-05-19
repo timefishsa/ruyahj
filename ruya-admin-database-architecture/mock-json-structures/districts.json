@@ -1,0 +1,7 @@
+[
+  { "id": 1, "city_id": 1, "name_ar": "جسر الستين الجنوبي", "name_en": "Sixty St. South Bridge", "slug": "sixty-south", "type": "bridge", "latitude": 15.3401, "longitude": 44.2065, "active": true },
+  { "id": 2, "city_id": 1, "name_ar": "شارع الزبيري", "name_en": "Az-Zubairy Street", "slug": "zubairy", "type": "street", "latitude": 15.3520, "longitude": 44.2050, "active": true },
+  { "id": 3, "city_id": 1, "name_ar": "تقاطع حدة", "name_en": "Haddah Intersection", "slug": "haddah-intersection", "type": "intersection", "latitude": 15.3290, "longitude": 44.2090, "active": true },
+  { "id": 4, "city_id": 2, "name_ar": "شارع 22 مايو", "name_en": "22 May Street", "slug": "22-may", "type": "street", "latitude": 12.7900, "longitude": 45.0200, "active": true },
+  { "id": 5, "city_id": 2, "name_ar": "جسر عمران", "name_en": "Imran Bridge", "slug": "imran-bridge", "type": "bridge", "latitude": 12.7705, "longitude": 45.0102, "active": true }
+]

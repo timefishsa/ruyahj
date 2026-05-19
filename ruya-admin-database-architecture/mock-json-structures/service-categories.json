@@ -1,0 +1,11 @@
+[
+  { "id": 1, "group": "design", "name_ar": "تصميم سوشيال ميديا", "name_en": "Social Media Design", "slug": "social-media-design", "icon": "instagram", "ordering": 1, "active": true },
+  { "id": 2, "group": "design", "name_ar": "موشن جرافيك", "name_en": "Motion Graphics", "slug": "motion-graphics", "icon": "play-circle", "ordering": 2, "active": true },
+  { "id": 3, "group": "design", "name_ar": "مونتاج فيديو", "name_en": "Video Editing", "slug": "video-editing", "icon": "film", "ordering": 3, "active": true },
+  { "id": 4, "group": "design", "name_ar": "هوية بصرية", "name_en": "Branding Identity", "slug": "branding-identity", "icon": "palette", "ordering": 4, "active": true },
+  { "id": 10, "group": "marketing", "name_ar": "إعلانات فيسبوك", "name_en": "Facebook Ads", "slug": "facebook-ads", "icon": "facebook", "ordering": 1, "active": true },
+  { "id": 11, "group": "marketing", "name_ar": "إعلانات تيك توك", "name_en": "TikTok Ads", "slug": "tiktok-ads", "icon": "tiktok", "ordering": 2, "active": true },
+  { "id": 12, "group": "marketing", "name_ar": "إعلانات سناب شات", "name_en": "Snapchat Ads", "slug": "snapchat-ads", "icon": "snapchat", "ordering": 3, "active": true },
+  { "id": 13, "group": "marketing", "name_ar": "إعلانات انستقرام", "name_en": "Instagram Ads", "slug": "instagram-ads", "icon": "instagram", "ordering": 4, "active": true },
+  { "id": 14, "group": "marketing", "name_ar": "إعلانات جوجل ماب", "name_en": "Google Maps Ads", "slug": "google-maps-ads", "icon": "map-pin", "ordering": 5, "active": true }
+]

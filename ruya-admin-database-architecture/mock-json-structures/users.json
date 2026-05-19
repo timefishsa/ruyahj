@@ -1,0 +1,35 @@
+[
+  {
+    "id": 7,
+    "name": "محمد علي",
+    "phone": "+967777123456",
+    "email": null,
+    "city_id": 1,
+    "language": "ar",
+    "status": "active",
+    "phone_verified_at": "2026-02-10T14:00:00Z",
+    "last_seen_at": "2026-05-15T08:00:00Z",
+    "created_at": "2026-02-10T13:55:00Z"
+  },
+  {
+    "id": 9,
+    "name": "ندى عبدالله",
+    "phone": "+967711445566",
+    "email": "nada@example.com",
+    "city_id": 2,
+    "language": "ar",
+    "status": "active",
+    "phone_verified_at": "2026-03-22T11:00:00Z",
+    "last_seen_at": "2026-05-14T19:30:00Z"
+  },
+  {
+    "id": 11,
+    "name": "خالد المنصور",
+    "phone": "+967775500110",
+    "email": null,
+    "city_id": 1,
+    "language": "ar",
+    "status": "blocked",
+    "phone_verified_at": "2026-01-05T10:00:00Z"
+  }
+]

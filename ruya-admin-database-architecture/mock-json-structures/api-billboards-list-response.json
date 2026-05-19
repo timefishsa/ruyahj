@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": 12, "code": "10234", "title": "جسر الستين الجنوبي", "type": "standard", "size": "8x16",
+      "city": { "id": 1, "name": "صنعاء", "slug": "sanaa" },
+      "district": { "id": 1, "name": "جوار الجامعة", "type": "bridge" },
+      "price": 12000, "currency": "YER",
+      "rating": 4.8, "status": "available",
+      "featured": true,
+      "cover_image": "https://cdn.ruya.ye/billboards/10234/card.jpg",
+      "is_favorited": false
+    },
+    {
+      "id": 13, "code": "10235", "title": "شارع الزبيري", "type": "standard", "size": "6x12",
+      "city": { "id": 1, "name": "صنعاء", "slug": "sanaa" },
+      "district": { "id": 2, "name": "أمام حدة مول", "type": "street" },
+      "price": 9500, "currency": "YER",
+      "rating": 4.7, "status": "available", "featured": true,
+      "cover_image": "https://cdn.ruya.ye/billboards/10235/card.jpg",
+      "is_favorited": false
+    },
+    {
+      "id": 14, "code": "10240", "title": "تقاطع حدة - LED", "type": "led_video", "size": "8x16",
+      "city": { "id": 1, "name": "صنعاء", "slug": "sanaa" },
+      "district": { "id": 3, "name": "خط الستين", "type": "intersection" },
+      "price": 11500, "currency": "YER",
+      "rating": 4.6, "status": "available", "featured": false,
+      "cover_image": "https://cdn.ruya.ye/billboards/10240/card.jpg",
+      "is_favorited": true
+    }
+  ],
+  "meta": {
+    "pagination": { "current_page": 1, "per_page": 20, "total": 312, "last_page": 16 },
+    "filters": { "applied": { "city": "sanaa" }, "available": { "types": ["standard","led_video"], "sizes": ["8x16","6x12","5x10","4x8","10x20"] } }
+  },
+  "links": {
+    "self": "https://api.ruya.ye/api/v1/billboards?page=1&filter[city]=sanaa",
+    "next": "https://api.ruya.ye/api/v1/billboards?page=2&filter[city]=sanaa",
+    "prev": null
+  }
+}

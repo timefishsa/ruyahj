@@ -1,0 +1,12 @@
+{
+  "billboard_id": 14,
+  "billboard_code": "10240",
+  "daily_capacity": 720,
+  "rows": [
+    { "date": "2026-06-01", "minutes_sold": 180, "minutes_capacity": 720, "minutes_remaining": 540 },
+    { "date": "2026-06-02", "minutes_sold": 90,  "minutes_capacity": 720, "minutes_remaining": 630 },
+    { "date": "2026-06-03", "minutes_sold": 720, "minutes_capacity": 720, "minutes_remaining": 0 },
+    { "date": "2026-06-04", "minutes_sold": 0,   "minutes_capacity": 720, "minutes_remaining": 720 },
+    { "date": "2026-06-05", "minutes_sold": 360, "minutes_capacity": 720, "minutes_remaining": 360 }
+  ]
+}

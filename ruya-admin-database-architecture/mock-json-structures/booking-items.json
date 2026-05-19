@@ -1,0 +1,42 @@
+[
+  {
+    "id": 9001,
+    "booking_id": 501,
+    "item_type": "standard_days",
+    "description": "حجز لوحة جسر الستين الجنوبي - 10 أيام",
+    "duration_seconds": null,
+    "daily_play_count": null,
+    "daily_minutes": null,
+    "total_days": 10,
+    "unit_price": 12000.00,
+    "quantity": 10,
+    "line_total": 120000.00,
+    "meta": { "weekend_multiplier_applied": false, "tier": "Premium" }
+  },
+  {
+    "id": 9002,
+    "booking_id": 502,
+    "item_type": "led_spot",
+    "description": "تشغيل فيديو 15 ثانية × 40 تشغيلة/يوم × 15 يوم",
+    "duration_seconds": 15,
+    "daily_play_count": 40,
+    "daily_minutes": 10,
+    "total_days": 15,
+    "unit_price": 75.00,
+    "quantity": 600,
+    "line_total": 45000.00,
+    "meta": { "led_pricing_key": "15", "season_multiplier": 1.0 }
+  },
+  {
+    "id": 9003,
+    "booking_id": 503,
+    "item_type": "service_package",
+    "description": "إعلانات فيسبوك - باقة Basic",
+    "duration_seconds": null,
+    "total_days": null,
+    "unit_price": 300.00,
+    "quantity": 1,
+    "line_total": 300.00,
+    "meta": { "package": "Basic", "delivery_days": 7 }
+  }
+]
